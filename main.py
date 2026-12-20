@@ -21,6 +21,7 @@ assert TEXT.strip() == TEXT
 def main():
     # Revision: exactly one sentence, exactly one upgrade.
     assert TEXT.count(".") == 1, "must stay a single sentence"
+    assert "noodle" in TEXT, "upgrade must name the noodles"
     assert 1 <= len(TEXT) <= CAP, f"{len(TEXT)} chars over cap {CAP}"
     print(f"one-packet-upgrade: {len(TEXT)}/{CAP} chars")
     os.makedirs("/output", exist_ok=True)
